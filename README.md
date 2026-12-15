@@ -2,17 +2,17 @@
 
 A daily entry journal. One commit, every day.
 
-🔥 **13-day streak** · 🎯 **110 / 300** builds
+🔥 **14-day streak** · 🎯 **111 / 300** builds
 
 ## Year Progress
 
-███████████████████░ 95.3%
+███████████████████░ 95.6%
 
-**Days completed:** 348 / 365
+**Days completed:** 349 / 365
 
 ## Latest
 
-[View today's entry →](./content/2026-12-14.md)
+[View today's entry →](./content/2026-12-15.md)
 
 [View all builds](/)
 
