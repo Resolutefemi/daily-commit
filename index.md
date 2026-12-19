@@ -6,7 +6,7 @@ layout: default
 
 <span class="hero-subtitle">by **Ayoola Damisile**</span>
 
-🔥 **17-day streak** &middot; 🎯 **114 / 300** entries
+🔥 **18-day streak** &middot; 🎯 **115 / 300** entries
 
 ---
 
@@ -143,6 +143,7 @@ layout: default
 | 15 | [2026-12-16](./content/2026-12-16.md) | <span class="title-truncate">Daily entry</span> |
 | 16 | [2026-12-17](./content/2026-12-17.md) | <span class="title-truncate">Daily entry</span> |
 | 17 | [2026-12-18](./content/2026-12-18.md) | <span class="title-truncate">Daily entry</span> |
+| 18 | [2026-12-19](./content/2026-12-19.md) | <span class="title-truncate">Daily entry</span> |
 
 ## Streak Calendar
 <div class="streak-calendar">
@@ -497,5 +498,6 @@ layout: default
 <div class="streak-day filled" title="2026-12-15"></div>
 <div class="streak-day filled" title="2026-12-16"></div>
 <div class="streak-day filled" title="2026-12-17"></div>
-<div class="streak-day filled today" title="2026-12-18"></div>
+<div class="streak-day filled" title="2026-12-18"></div>
+<div class="streak-day filled today" title="2026-12-19"></div>
 </div>
